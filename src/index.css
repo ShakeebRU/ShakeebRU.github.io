@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Plus Jakarta Sans", Inter, sans-serif;
+  --color-bg: hsl(222 50% 5%);
+  --color-fg: hsl(215 25% 96%);
+  --color-muted: hsl(222 35% 15%);
+  --color-muted-fg: hsl(215 20% 68%);
+  --color-card: hsl(222 45% 9%);
+  --color-elevated: hsl(222 45% 11%);
+  --color-border: hsl(222 35% 18%);
+  --color-primary: hsl(217 91% 60%);
+  --color-primary-fg: #fff;
+  --color-secondary: hsl(213 94% 68%);
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  scroll-padding-top: 88px;
+}
+
+section[id] {
+  scroll-margin-top: 88px;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: hsl(217 91% 60% / 0.35);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.starfield {
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, rgba(255, 255, 255, 0.45), transparent),
+    radial-gradient(1px 1px at 28% 72%, rgba(255, 255, 255, 0.28), transparent),
+    radial-gradient(1.5px 1.5px at 46% 32%, rgba(147, 197, 253, 0.35), transparent),
+    radial-gradient(1px 1px at 63% 81%, rgba(255, 255, 255, 0.22), transparent),
+    radial-gradient(1px 1px at 77% 24%, rgba(255, 255, 255, 0.4), transparent),
+    radial-gradient(1.5px 1.5px at 88% 58%, rgba(147, 197, 253, 0.3), transparent),
+    radial-gradient(1px 1px at 8% 88%, rgba(255, 255, 255, 0.2), transparent),
+    radial-gradient(1px 1px at 94% 12%, rgba(255, 255, 255, 0.32), transparent);
+}
+
+.hero-glow {
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 0%, hsl(217 91% 60% / 0.14), transparent 60%),
+    radial-gradient(ellipse 40% 30% at 80% 20%, hsl(213 94% 68% / 0.08), transparent 50%);
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+}
