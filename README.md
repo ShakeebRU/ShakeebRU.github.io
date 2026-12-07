@@ -14,9 +14,16 @@ Open the URL Vite prints (usually `http://localhost:5173`).
 
 ## GitHub Pages
 
-This repo deploys automatically from `main` via GitHub Actions.
-
 Live site: https://shakeebru.github.io/
+
+Built files are in `docs/` (GitHub Pages source). After content changes:
+
+```bash
+npm run build
+git add docs
+git commit -m "Update site build"
+git push
+```
 
 ## Deploy to Vercel
 
