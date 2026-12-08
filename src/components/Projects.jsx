@@ -25,12 +25,12 @@ export default function Projects() {
   }
 
   return (
-    <section id="projects" className="starfield border-t border-border py-20">
+    <section id="projects" className="border-t border-white/10 py-20">
       <div className="mx-auto max-w-6xl px-6">
         <div className="mb-8 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="mb-3 inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 text-[11px] tracking-wide text-muted-fg ring-1 ring-border">
-              <span className="h-1.5 w-1.5 rounded-full bg-primary" />
+            <p className="kicker mb-3">
+              <span className="kicker-dot" />
               02 // FEATURED PRODUCT SHOWCASE
             </p>
             <h2 className="font-display text-3xl font-extrabold sm:text-4xl">
@@ -50,7 +50,7 @@ export default function Projects() {
               onClick={() => pick(c)}
               className={`rounded-full px-3 py-1.5 text-[12px] ${
                 cat === c
-                  ? 'bg-primary text-white'
+                  ? 'bg-sky-400 font-semibold text-slate-950'
                   : 'bg-white/5 text-muted-fg ring-1 ring-border hover:bg-white/10'
               }`}
             >
@@ -63,8 +63,8 @@ export default function Projects() {
           {slice.map((p) => (
             <article
               key={p.title}
-              className={`overflow-hidden rounded-2xl bg-card ring-1 ${
-                p.featured ? 'ring-primary/50 md:col-span-2 xl:col-span-2' : 'ring-border'
+              className={`card-surface overflow-hidden rounded-2xl ${
+                p.featured ? 'ring-1 ring-sky-400/40 md:col-span-2 xl:col-span-2' : ''
               }`}
             >
               <div className="relative">

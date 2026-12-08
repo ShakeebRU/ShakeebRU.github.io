@@ -6,10 +6,10 @@ const icons = [Cpu, Smartphone, LineChart]
 
 export default function Featured() {
   return (
-    <section id="fyp" className="starfield border-t border-border py-20">
+    <section id="fyp" className="border-t border-white/10 py-20">
       <div className="mx-auto max-w-6xl px-6">
-        <p className="mb-3 inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 text-[11px] tracking-wide text-muted-fg ring-1 ring-border">
-          <span className="h-1.5 w-1.5 rounded-full bg-primary" />
+        <p className="kicker mb-3">
+          <span className="kicker-dot" />
           00 // FLAGSHIP PROJECT
         </p>
 
@@ -24,14 +24,14 @@ export default function Featured() {
 
             <div className="mt-6 flex flex-wrap gap-1.5">
               {featured.tags.map((t) => (
-                <span key={t} className="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-muted-fg ring-1 ring-border">
+                <span key={t} className="rounded-md bg-sky-400/10 px-2.5 py-1 font-mono text-[11px] text-sky-200 ring-1 ring-sky-400/20">
                   {t}
                 </span>
               ))}
             </div>
           </div>
 
-          <div className="overflow-hidden rounded-2xl ring-1 ring-border">
+          <div className="card-surface overflow-hidden rounded-2xl">
             <div className="relative">
               <span className="absolute left-3 top-3 z-20 rounded-full bg-black/50 px-2 py-0.5 text-[10px] text-white ring-1 ring-white/15 backdrop-blur">
                 ● {featured.tag}
@@ -50,7 +50,7 @@ export default function Featured() {
           {featured.layers.map((layer, i) => {
             const Icon = icons[i]
             return (
-              <article key={layer.title} className="rounded-2xl bg-card p-5 ring-1 ring-border">
+              <article key={layer.title} className="card-surface card-hover rounded-2xl p-5">
                 <Icon size={16} className="text-primary" />
                 <h3 className="mt-3 font-display font-bold">{layer.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-fg">{layer.text}</p>

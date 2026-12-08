@@ -21,10 +21,10 @@ const focus = [
 
 export default function About() {
   return (
-    <section id="about" className="border-t border-border bg-black/30 py-20">
+    <section id="about" className="border-t border-white/10 py-20">
       <div className="mx-auto max-w-6xl px-6">
-        <p className="mb-3 inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 text-[11px] tracking-wide text-muted-fg ring-1 ring-border">
-          <span className="h-1.5 w-1.5 rounded-full bg-primary" />
+        <p className="kicker mb-3">
+          <span className="kicker-dot" />
           01 // ENGINEERING & CV
         </p>
         <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
@@ -43,7 +43,7 @@ export default function About() {
               TechnoSofts, and Cofcode — including Daily Verses and VPN Max on Google Play —
               plus ESP32 firmware and Python printer software (SerialEx, Famjet M5).
             </p>
-            <div className="mt-8 rounded-2xl bg-card p-5 ring-1 ring-border">
+            <div className="card-surface mt-8 rounded-2xl p-5">
               <p className="text-[10px] uppercase tracking-[0.16em] text-primary">Education</p>
               <h3 className="mt-2 font-display text-lg font-bold">{education.degree}</h3>
               <p className="text-sm text-muted-fg">{education.school}</p>
@@ -54,7 +54,7 @@ export default function About() {
           </div>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
             {focus.map((item) => (
-              <article key={item.title} className="rounded-2xl bg-card p-5 ring-1 ring-border">
+              <article key={item.title} className="card-surface rounded-2xl p-5">
                 <h3 className="font-display font-bold">{item.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-fg">{item.text}</p>
               </article>

@@ -10,7 +10,7 @@ function CopyRow({ label, value, href }) {
     setTimeout(() => setCopied(false), 1600)
   }
   return (
-    <div className="flex items-center justify-between gap-3 rounded-2xl bg-card p-4 ring-1 ring-border">
+    <div className="card-surface flex items-center justify-between gap-3 rounded-2xl p-4">
       <a href={href} className="min-w-0">
         <p className="text-[11px] text-muted-fg">{label}</p>
         <p className="truncate font-display text-lg font-bold">{value}</p>
@@ -38,10 +38,10 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="border-t border-border bg-black/40 py-20">
+    <section id="contact" className="border-t border-white/10 py-20">
       <div className="mx-auto max-w-6xl px-6">
-        <p className="mb-3 inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 text-[11px] tracking-wide text-muted-fg ring-1 ring-border">
-          <span className="h-1.5 w-1.5 rounded-full bg-primary" />
+        <p className="kicker mb-3">
+          <span className="kicker-dot" />
           07 // START A CONVERSATION
         </p>
         <h2 className="font-display text-3xl font-extrabold sm:text-4xl">Let's build something that ships.</h2>
@@ -54,16 +54,16 @@ export default function Contact() {
             <CopyRow label="Direct Email" value={profile.email} href={`mailto:${profile.email}`} />
             <CopyRow label="Phone / WhatsApp" value={profile.phone} href={`https://wa.me/${profile.phoneRaw}`} />
             <div className="flex gap-2 pt-2">
-              <a href={profile.github} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-card px-4 py-2 text-sm ring-1 ring-border">
+              <a href={profile.github} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white/5 px-4 py-2 text-sm ring-1 ring-white/15">
                 GitHub
               </a>
-              <a href={profile.linkedin} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-card px-4 py-2 text-sm ring-1 ring-border">
+              <a href={profile.linkedin} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white/5 px-4 py-2 text-sm ring-1 ring-white/15">
                 LinkedIn
               </a>
             </div>
           </div>
 
-          <form onSubmit={submit} className="space-y-4 rounded-2xl bg-card p-6 ring-1 ring-border">
+          <form onSubmit={submit} className="card-surface space-y-4 rounded-2xl p-6">
             <div className="grid gap-4 sm:grid-cols-2">
               <label className="block text-sm">
                 <span className="text-muted-fg">Your Name *</span>
@@ -88,7 +88,7 @@ export default function Contact() {
               <span className="text-muted-fg">Project Details *</span>
               <textarea required name="message" rows={5} placeholder="Tell me about the app, APIs, and timeline..." className="mt-1 w-full resize-y rounded-xl bg-black/30 px-3 py-2.5 outline-none ring-1 ring-border focus:ring-primary" />
             </label>
-            <button type="submit" className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-medium text-white">
+            <button type="submit" className="inline-flex items-center gap-2 rounded-full bg-sky-400 px-5 py-2.5 text-sm font-semibold text-slate-950">
               <Mail size={14} /> {sent ? 'Opening email…' : 'Send Message Inquiry'}
             </button>
           </form>

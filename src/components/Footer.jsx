@@ -3,10 +3,10 @@ import { profile } from '../data'
 
 export default function Footer() {
   return (
-    <footer className="border-t border-border py-10">
+    <footer className="border-t border-white/10 py-10">
       <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-6 sm:flex-row sm:items-center">
         <div className="flex items-center gap-3">
-          <span className="grid h-10 w-10 place-items-center rounded-full bg-primary text-xs font-bold">
+          <span className="grid h-10 w-10 place-items-center rounded-full bg-sky-400 text-xs font-bold text-slate-950">
             {profile.short}
           </span>
           <div>

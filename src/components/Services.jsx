@@ -2,10 +2,10 @@ import { services, profile } from '../data'
 
 export default function Services() {
   return (
-    <section id="services" className="starfield border-t border-border py-20">
+    <section id="services" className="border-t border-white/10 py-20">
       <div className="mx-auto max-w-6xl px-6">
-        <p className="mb-3 inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 text-[11px] tracking-wide text-muted-fg ring-1 ring-border">
-          <span className="h-1.5 w-1.5 rounded-full bg-primary" />
+        <p className="kicker mb-3">
+          <span className="kicker-dot" />
           05 // ENGINEERING SERVICES
         </p>
         <h2 className="font-display text-3xl font-extrabold sm:text-4xl">What I can take on.</h2>
@@ -14,7 +14,7 @@ export default function Services() {
         </p>
         <div className="mt-10 grid gap-4 md:grid-cols-2">
           {services.map((s) => (
-            <article key={s.title} className="flex flex-col rounded-2xl bg-card p-6 ring-1 ring-border">
+            <article key={s.title} className="card-surface card-hover flex flex-col rounded-2xl p-6">
               <h3 className="font-display text-xl font-bold">{s.title}</h3>
               <p className="mt-1 text-sm text-primary">{s.kicker}</p>
               <p className="mt-3 text-sm leading-relaxed text-muted-fg">{s.text}</p>

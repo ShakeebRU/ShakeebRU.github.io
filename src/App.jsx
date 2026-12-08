@@ -1,3 +1,4 @@
+import Background from './components/Background'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Featured from './components/Featured'
@@ -13,19 +14,22 @@ import Footer from './components/Footer'
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-bg text-fg">
-      <Navbar />
-      <Hero />
-      <Featured />
-      <Stack />
-      <Embedded />
-      <Projects />
-      <About />
-      <Experience />
-      <Skills />
-      <Services />
-      <Contact />
-      <Footer />
+    <div className="relative min-h-screen text-fg">
+      <Background />
+      <div className="relative z-10">
+        <Navbar />
+        <Hero />
+        <Featured />
+        <Stack />
+        <Embedded />
+        <Projects />
+        <About />
+        <Experience />
+        <Skills />
+        <Services />
+        <Contact />
+        <Footer />
+      </div>
     </div>
   )
 }
