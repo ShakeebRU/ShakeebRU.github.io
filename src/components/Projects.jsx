@@ -1,9 +1,9 @@
 import { useMemo, useState } from 'react'
 import { ExternalLink } from 'lucide-react'
 import { categories, projects } from '../data'
-import PhoneMock from './PhoneMock'
+import ProjectShot from './ProjectShot'
 
-const PAGE = 6
+const PAGE = 9
 
 export default function Projects() {
   const [cat, setCat] = useState('All')
@@ -38,7 +38,7 @@ export default function Projects() {
             </h2>
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-muted-fg">
-            Led by the Smart Water Quality FYP, then Flutter apps, ESP32 firmware, and industrial Python systems.
+            Real screens from City Paper, S-Oil, S-Bus, Malik Impex, SK Framers, laundry, VPN Max, and more.
           </p>
         </div>
 
@@ -71,7 +71,7 @@ export default function Projects() {
                 <span className="absolute left-3 top-3 z-20 rounded-full bg-black/50 px-2 py-0.5 text-[10px] text-white ring-1 ring-white/15 backdrop-blur">
                   ● {p.tag}
                 </span>
-                <PhoneMock tone={p.tone} screen={p.screen} kind={p.kind} tall={p.featured} />
+                <ProjectShot project={p} />
               </div>
               <div className="p-5">
                 <p className="text-[10px] uppercase tracking-[0.16em] text-primary">{p.category}</p>

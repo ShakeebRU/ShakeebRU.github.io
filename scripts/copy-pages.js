@@ -9,9 +9,11 @@ for (const name of ['index.html', 'favicon.svg', 'icons.svg', '.nojekyll']) {
   if (existsSync(from)) cpSync(from, resolve(root, name), { force: true })
 }
 
-const assetsFrom = resolve(dist, 'assets')
-const assetsTo = resolve(root, 'assets')
-if (existsSync(assetsTo)) rmSync(assetsTo, { recursive: true, force: true })
-if (existsSync(assetsFrom)) cpSync(assetsFrom, assetsTo, { recursive: true })
+for (const folder of ['assets', 'projects']) {
+  const from = resolve(dist, folder)
+  const to = resolve(root, folder)
+  if (existsSync(to)) rmSync(to, { recursive: true, force: true })
+  if (existsSync(from)) cpSync(from, to, { recursive: true })
+}
 
 console.log('Copied GitHub Pages files to repo root.')
