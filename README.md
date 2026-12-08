@@ -16,11 +16,11 @@ Open the URL Vite prints (usually `http://localhost:5173`).
 
 Live site: https://shakeebru.github.io/
 
-Built files are in `docs/` (GitHub Pages source). After content changes:
+`username.github.io` sites publish from the **repo root**, so `npm run build` copies the production files there (`index.html`, `assets/`).
 
 ```bash
 npm run build
-git add docs
+git add index.html assets favicon.svg
 git commit -m "Update site build"
 git push
 ```
